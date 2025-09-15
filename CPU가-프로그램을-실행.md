@@ -57,7 +57,6 @@ C = A + B는 컴파일러를 통해 LOAD [10], ADD [11], STORE [12]로 변환되
 
 두번째 이 주소는 메모리 주소 레지스터로 전달됩니다 그리고 메모리 주소 레지스터는 100번지에 있는 데이터를 가져옵니다
 
-<img width=" 35 " height="100" alt="image" src="https://github.com/user-attachments/assets/06a6f713-d82b-425d-beb9-6a360c6a599e" />
 
 <img width="330" height="330" alt="ScreenShot Tool -20250915223032" src="https://github.com/user-attachments/assets/0a3f3681-f5a2-4106-b8a0-8c648eac8959" />
 
