@@ -47,6 +47,8 @@ C = A + B는 컴파일러를 통해 LOAD [10], ADD [11], STORE [12]로 변환되
 
 ### 그럼 이제 CPU가 어떻게 처리하는 과정을 보여주겠습니다
 
+### Fetch(인출): 메모리 데이터를 CPU로 가져오는 과정
+
 <img width="360" height="360" alt="ScreenShot Tool -20250915213317" src="https://github.com/user-attachments/assets/50a94bd5-ad84-4683-9354-7fe35ce0a055" />
  
  
@@ -57,9 +59,6 @@ C = A + B는 컴파일러를 통해 LOAD [10], ADD [11], STORE [12]로 변환되
 
 <img width="360" height="360" alt="ScreenShot Tool -20250915223032" src="https://github.com/user-attachments/assets/0a3f3681-f5a2-4106-b8a0-8c648eac8959" />
 
-
-
-### Fetch(인출): 메모리 데이터를 CPU로 가져오는 과정
 1. 프로그램 카운터에 가져와야 될 메모리 주소가 있습니다
 2. 이 주소는 메모리 주소 레지스터로 전달됩니다 
 3. 메모리 주소 레지스터는 100번지에 있는 데이터를 가져옵니다
