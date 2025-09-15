@@ -17,9 +17,20 @@
 * Store / Writeback(쓰기) : 명령어대로 처리 완료된 데이터를 메모리에 기록합니다.
 ```
 
+CPU 작동 원리
+C언어나 파이썬같은 고급언어로 작성된 프로그램은 컴파일러를 통해 어셈블리어로 변환되고 어셈블리어는 어셈블러를 통해 기계어로 변환됩니다.
 
-## 레지스터
+위와 같은 과정을 간단히 C = A + B로 표현해보겠습니다.
 
+
+변환되는 과정
+C = A + B는 컴파일러를 통해 LOAD [10], ADD [11], STORE [12]로 변환되고 어셈블러를 통해 각각 기계어로 변환됩니다.
+
+
+두줄에 걸쳐 저장된 명령어들
+어셈블리어 명령어 하나당 16비트의 기계어로 변환되는데 RAM은 8비트씩 저장하므로 두줄에 걸쳐 저장됩니다.
+
+### 그럼 이제 CPU가 어떻게 처리하는 과정을 보여주겠습니다
 
 <img width="360" height="360" alt="ScreenShot Tool -20250915213317" src="https://github.com/user-attachments/assets/50a94bd5-ad84-4683-9354-7fe35ce0a055" />
 
@@ -28,27 +39,26 @@
 * 메모리 버퍼 레지스터: 메모리 주소 레지스터가 가져온 데이터나 명령어를 일시적으로 저장합니다. 
  
 
-<img width="360" height="360" alt="ScreenShot Tool -20250915210932" src="https://github.com/user-attachments/assets/cd88c519-f445-4e32-a16a-4e9f256542d8" />  
+<img width="360" height="360" alt="ScreenShot Tool -20250915222420" src="https://github.com/user-attachments/assets/02b53fde-ee28-414b-9b13-683798748779" />
+
 
 <img width=" 35 " height="100" alt="image" src="https://github.com/user-attachments/assets/06a6f713-d82b-425d-beb9-6a360c6a599e" />
 
+<img width="360" height="360" alt="ScreenShot Tool -20250915223032" src="https://github.com/user-attachments/assets/0a3f3681-f5a2-4106-b8a0-8c648eac8959" />
 
 
-<img width="360" height="360"  alt="ScreenShot Tool -20250915211658" src="https://github.com/user-attachments/assets/3fe1c598-f991-419e-87b2-2ddae95a9592" />
-
-### Fetch(인출) 과정
+기계어-> 언어로 변환 
+### Fetch(인출): 메모리 데이터를 CPU로 가져오는 과정
 1. 프로그램 카운터에 가져와야 될 메모리 주소가 있습니다
-2, 이 주소는 메모리 주소 레지스터로 전달되고 
+2. 이 주소는 메모리 주소 레지스터로 전달됩니다 
 3. 메모리 주소 레지스터는 100번지에 있는 데이터를 가져옵니다
-
 4. 그리고 메모리 버퍼 레지스터에 저장합니다
 
-* 결론은 메모리 데이터를 CPU로 가져오는 과정이 인출입니다.
-
 * 메모리 버퍼 레지스터:  이 레지스터에 저장된 내용 중에  명령어 레지스터와 누산기 레지스터로 전달됩니다.
+### Decode(해석): 
+1. 이 정보는 메모리 10번지에 있는 데이터 가져오라는 명령으로 명령 레지스터로 이동합니다
 
-<img width="360" height="360" alt="ScreenShot Tool -20250915213730" src="https://github.com/user-attachments/assets/a27ce8b4-d824-4682-8464-366fa164d167" />
-
+<img width="360" height="360" alt="ScreenShot Tool -20250915221702" src="https://github.com/user-attachments/assets/acd44607-0659-4fa9-8bea-3b3106d6785d" />
 
 
 
