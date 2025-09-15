@@ -50,25 +50,24 @@ C = A + B는 컴파일러를 통해 LOAD [10], ADD [11], STORE [12]로 변환되
 ### Fetch(인출): 메모리 데이터를 CPU로 가져오는 과정
 
 <img width="360" height="360" alt="ScreenShot Tool -20250915213317" src="https://github.com/user-attachments/assets/50a94bd5-ad84-4683-9354-7fe35ce0a055" />
- 
+
+ 첫번째 프로그램 카운터에 가져와야 될 메모리 주소가 있습니다
  
 <img width="360" height="360" alt="ScreenShot Tool -20250915222420" src="https://github.com/user-attachments/assets/02b53fde-ee28-414b-9b13-683798748779" />
 
+두번째 이 주소는 메모리 주소 레지스터로 전달됩니다 그리고 메모리 주소 레지스터는 100번지에 있는 데이터를 가져옵니다
 
 <img width=" 35 " height="100" alt="image" src="https://github.com/user-attachments/assets/06a6f713-d82b-425d-beb9-6a360c6a599e" />
 
 <img width="360" height="360" alt="ScreenShot Tool -20250915223032" src="https://github.com/user-attachments/assets/0a3f3681-f5a2-4106-b8a0-8c648eac8959" />
 
-1. 프로그램 카운터에 가져와야 될 메모리 주소가 있습니다
-2. 이 주소는 메모리 주소 레지스터로 전달됩니다 
-3. 메모리 주소 레지스터는 100번지에 있는 데이터를 가져옵니다
-4. 그리고 메모리 버퍼 레지스터에 저장합니다
+마지막으로 메모리 버퍼 레지스터에 저장합니다
 
 ### Decode(해석): 
-1. 이 정보는 메모리 10번지에 있는 데이터 가져오라는 명령으로 명령 레지스터로 이동합니다
 
 <img width="360" height="360" alt="ScreenShot Tool -20250915221702" src="https://github.com/user-attachments/assets/acd44607-0659-4fa9-8bea-3b3106d6785d" />
 
+이 정보는 메모리 10번지에 있는 데이터 가져오라는 명령으로 명령 레지스터로 이동합니다
 
 사진출처 
 CPU는 어떻게 작동할까? https://www.youtube.com/watch?v=Fg00LN30Ezg
