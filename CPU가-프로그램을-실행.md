@@ -47,7 +47,7 @@ C = A + B는 컴파일러를 통해 LOAD [10], ADD [11], STORE [12]로 변환되
 
 ### 그럼 이제 CPU가 어떻게 처리하는 과정을 보여주겠습니다
 
-### Fetch(인출): 메모리 데이터를 CPU로 가져오는 과정
+#### Fetch(인출): 메모리 데이터를 CPU로 가져오는 과정
 
 <img width="330" height="330" alt="ScreenShot Tool -20250915213317" src="https://github.com/user-attachments/assets/50a94bd5-ad84-4683-9354-7fe35ce0a055" />
 
