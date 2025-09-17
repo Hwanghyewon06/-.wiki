@@ -142,15 +142,17 @@ Store (저장) 단계
 4. 결과 값이 메모리에 기록되면, 프로그램은 실행을 완료합니다.
 이유: 모든 연산이 끝나고, 연산 결과가 지정된 위치에 저장되어야 프로그램의 목적이 달성됩니다.
 ```
-1. 
-<img width="310" height="310" alt="ScreenShot Tool -20250916213222" src="https://github.com/user-attachments/assets/64422ecd-6b55-4687-91c3-68261864028e" />
 
-2.
-<img width="310" height="310" alt="ScreenShot Tool -20250916213551" src="https://github.com/user-attachments/assets/ce14728f-6eac-4d40-8eeb-34aefef4275c" />
+<img width="310" height="310" alt="ScreenShot Tool -20250917165257" src="https://github.com/user-attachments/assets/a4680a32-fd4e-4832-adda-392b5ed30c4b" />
 
-3.
 
-<img width="310" height="310" alt="ScreenShot Tool -20250916213737" src="https://github.com/user-attachments/assets/b8a9f77e-2ab1-41b9-a91d-c68bf2b878a6" />
+
+<img width="310" height="310" alt="ScreenShot Tool -20250917170319" src="https://github.com/user-attachments/assets/f11e5f71-e64d-4018-bc97-8831c9736958" />
+
+
+
+<img width="310" height="310" alt="ScreenShot Tool -20250917170758" src="https://github.com/user-attachments/assets/3bc4849b-3cd3-446b-950c-7c2d875f9abb" />
+
 
 
 
