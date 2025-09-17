@@ -119,7 +119,7 @@ C언어나 파이썬같은 고급언어로 작성된 프로그램은 컴파일�
 
 <img width="310" height="310" alt="ScreenShot Tool -20250916211621" src="https://github.com/user-attachments/assets/4052952f-afff-4b05-b183-7f5314363e9e" />
 
-4.
+
 <img width="310" height="310" alt="ScreenShot Tool -20250916211621" src="https://github.com/user-attachments/assets/8eb38476-70d9-48f3-acb1-a3302f9d9def" />
 
 5.
