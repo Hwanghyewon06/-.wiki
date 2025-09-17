@@ -119,11 +119,8 @@ C언어나 파이썬같은 고급언어로 작성된 프로그램은 컴파일�
 
 <img width="310" height="310" alt="ScreenShot Tool -20250916211621" src="https://github.com/user-attachments/assets/4052952f-afff-4b05-b183-7f5314363e9e" />
 
+<img width="310" height="310" alt="ScreenShot Tool -20250917164535" src="https://github.com/user-attachments/assets/f5e50c63-8495-4300-ad54-18b568c6c89a" />
 
-<img width="310" height="310" alt="ScreenShot Tool -20250916211621" src="https://github.com/user-attachments/assets/8eb38476-70d9-48f3-acb1-a3302f9d9def" />
-
-5.
-<img width="310" height="310" alt="ScreenShot Tool -20250916212129" src="https://github.com/user-attachments/assets/533e03ce-a9e6-4950-a6d1-cdf42e2ac596" />
 
 1001100
 00001011 기계어는 ADD[11]로 변환
