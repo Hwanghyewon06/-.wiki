@@ -66,16 +66,8 @@
 | 배포 URL 제출 | 작동이 확인된 URL을 보고서에 첨부하고, 예측 기능이 정상적으로 작동하는지 검증                                                       | 서비스 완성도와 접근성을 확인하며 최종 결과를 공유하는 절차를 이해            |
 
 
-
-
-<img width="500" height="500" alt="ScreenShot Tool -20251107112529" src="..." />
-
-
-
-
-
-<img width="500" height="500" alt="ScreenShot Tool -20251107112317" src="..." />
-
+<img width="500" height="500" alt="ScreenShot Tool -20251107112529" src="https://github.com/user-attachments/assets/abc12345..." />
+<img width="500" height="500" alt="ScreenShot Tool -20251107112317" src="https://github.com/user-attachments/assets/def67890..." />
 
 
 
