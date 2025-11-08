@@ -65,6 +65,21 @@
 | 웹서비스 배포   | Netlify를 활용해 완성된 웹 페이지를 업로드하고, 외부 사용자가 접근 가능한 URL로 배포                                               | 학습된 모델을 실제 사용자에게 제공하기 위한 웹 배포 과정을 실습하며 배포 개념을 이해 |
 | 배포 URL 제출 | 작동이 확인된 URL을 보고서에 첨부하고, 예측 기능이 정상적으로 작동하는지 검증                                                       | 서비스 완성도와 접근성을 확인하며 최종 결과를 공유하는 절차를 이해            |
 
+
+<!-- 이미지 1 -->
+<img src="C:\Users\hwhjh\Downloads\ScreenShot Tool -20251107112529.png" 
+     width="320" height="260" 
+     alt="TEST 실패 사례">
+
+<br>
+
+<!-- 이미지 2 -->
+<img src="C:\Users\hwhjh\Downloads\ScreenShot Tool -20251107112317.png" 
+     width="320" height="260" 
+     alt="TEST 성공 사례">
+
+
+
 ** 실패 사례 1 **
 
 항목 | 내용
