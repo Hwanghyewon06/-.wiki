@@ -66,17 +66,6 @@
 | 배포 URL 제출 | 작동이 확인된 URL을 보고서에 첨부하고, 예측 기능이 정상적으로 작동하는지 검증                                                       | 서비스 완성도와 접근성을 확인하며 최종 결과를 공유하는 절차를 이해            |
 
 
-<!-- 이미지 1 -->
-<img src="C:\Users\hwhjh\Downloads\ScreenShot Tool -20251107112529.png" 
-     width="320" height="260" 
-     alt="TEST 실패 사례">
-
-<br>
-
-<!-- 이미지 2 -->
-<img src="C:\Users\hwhjh\Downloads\ScreenShot Tool -20251107112317.png" 
-     width="320" height="260" 
-     alt="TEST 성공 사례">
 
 
 
