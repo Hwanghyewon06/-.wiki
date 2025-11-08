@@ -1,4 +1,4 @@
-#  AI 이미지 도감 제작 보고서
+#  AI 이미지 도감 제작 보고서 (컵, 가위, 연필)
 
 ## 1. 과제 목표
 
@@ -66,12 +66,9 @@
 | 배포 URL 제출 | 작동이 확인된 URL을 보고서에 첨부하고, 예측 기능이 정상적으로 작동하는지 검증                                                       | 서비스 완성도와 접근성을 확인하며 최종 결과를 공유하는 절차를 이해            |
 
 
-<img width="500" height="500" alt="ScreenShot Tool -20251107112529"
-     src="C:/Users/hwhjh/Downloads/ScreenShot Tool -20251107112529.png" />
+<img width="250" height="250" alt="ScreenShot Tool -20251107112529" src="https://github.com/user-attachments/assets/140c021e-46be-4c58-8c70-bdaf0657904d" />
 
-<img width="500" height="500" alt="ScreenShot Tool -20251107112317"
-     src="C:/Users/hwhjh/Downloads/ScreenShot Tool -20251107112317.png" />
-
+<img width="250" height="250" alt="ScreenShot Tool -20251107112317" src="https://github.com/user-attachments/assets/f8998228-de0b-48c0-8602-636d339d2f7d" />
 
 
 ** 실패 사례 1 **
