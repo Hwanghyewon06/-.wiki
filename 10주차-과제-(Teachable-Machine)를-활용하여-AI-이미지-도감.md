@@ -49,8 +49,8 @@
 | ** 배포 URL 제출 ** | 작동이 확인된 URL을 보고서에 첨부하고, 예측 기능이 정상적으로 작동하는지 검증 작동 여부를 점검합니다                                                    |           |
 
 
-<img width="250" height="250" alt="ScreenShot Tool -20251107112529" src="https://github.com/user-attachments/assets/140c021e-46be-4c58-8c70-bdaf0657904d" />
-<img width="250" height="250" alt="ScreenShot Tool -20251109105856" src="https://github.com/user-attachments/assets/c623c8bd-aa4e-46c7-bf3a-19624cc7a0ea" />
+<img width="500" height="500" alt="ScreenShot Tool -20251107112529" src="https://github.com/user-attachments/assets/140c021e-46be-4c58-8c70-bdaf0657904d" />
+<img width="500" height="500" alt="ScreenShot Tool -20251109105856" src="https://github.com/user-attachments/assets/c623c8bd-aa4e-46c7-bf3a-19624cc7a0ea" />
 
 ** 실패 사례  **
 
