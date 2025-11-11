@@ -112,7 +112,7 @@
 | **모델 파일**    | model.json, metadata.json, weights.bin                              |
 | **웹 코드 구성**  | index.html (확률 그래프 + 설명 표시)                                         |
 | **배포 플랫폼**   | Netlify                                                             |
-| **최종 배포 주소** | 🔗 [https://(내-사이트명).netlify.app](https://%28내-사이트명%29.netlify.app) |
+| **최종 배포 주소** | 🔗 [https://(내-사이트명).netlify.app](https://celebrated-biscuit-11caa4.netlify.app/) |
 
 ---
 
