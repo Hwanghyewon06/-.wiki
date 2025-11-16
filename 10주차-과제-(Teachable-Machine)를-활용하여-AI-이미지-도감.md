@@ -86,7 +86,7 @@
 ---
 
 ## 4. 최종 재포 주소                                                                              
-| **최종 배포 주소** | 🔗 [https://(내-사이트명).netlify.app](https://celebrated-biscuit-11caa4.netlify.app/) |
+| **최종 배포 주소** |  [https://(내-사이트명).netlify.app](https://celebrated-biscuit-11caa4.netlify.app/) |
 
 ---
 
