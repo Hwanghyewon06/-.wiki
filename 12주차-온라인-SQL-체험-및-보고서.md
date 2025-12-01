@@ -34,4 +34,9 @@ B-1. 데이터 입력 (INSERT) | ``` INSERT INTO mysql_test_a (id, firstname, la
 -- | -- | --
 B-2. 데이터 수정 (UPDATE) | ``` UPDATE mysql_test_a SET email = 'new_email@test.com' WHERE id = 1; ``` | id가 1인 레코드의 이메일 주소를 수정하고, SELECT *로 수정된 결과를 캡처합니다.
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c5f72f92-4fe8-45cc-a84e-70e569fee75e" />
+
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/1132ad63-22c1-4d4e-9ef2-d4984321f990" />
+
 
