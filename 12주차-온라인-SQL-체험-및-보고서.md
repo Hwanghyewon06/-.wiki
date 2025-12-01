@@ -26,5 +26,8 @@ B-1. 데이터 입력 (INSERT) | ``` INSERT INTO mysql_test_a (id, firstname, la
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/a09cce4b-cc56-4eae-9dec-ec82e22f69d1" />
 
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d091fe79-1504-4f30-9f90-691586fc4710" />
+
+
 
 
