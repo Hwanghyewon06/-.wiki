@@ -36,11 +36,14 @@ B-2. 데이터 수정 (UPDATE) | ``` UPDATE mysql_test_a SET email = 'new_email@
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c5f72f92-4fe8-45cc-a84e-70e569fee75e" />
 
-
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/1132ad63-22c1-4d4e-9ef2-d4984321f990" />
 
 단계 | SQL 명령어 | 실행 목적 및 보고서 내용
 -- | -- | --
 B-3. 데이터 조회 (SELECT 조건) | ``` SELECT firstname, email FROM mysql_test_a WHERE id >= 3;```  | 특정 조건(id가 3 이상)을 만족하는 데이터의 특정 속성(firstname, email)만 조회한 결과를 캡처합니다.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d92f7e00-97dd-443c-81ec-dedcf759e42a" />
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d5ae96da-695d-45f5-a423-f655017cf44d" />
 
 
