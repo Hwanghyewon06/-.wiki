@@ -104,10 +104,19 @@ SELECT * FROM department;
 ```
 ## 실습 소감 
 
-이번 실습에서는 SQLite를 사용하여 학과 정보를 저장할 테이블을 생성하고 데이터를 삽입·조회해보았습니다. 그리고 메모리 상의 데이터베이스를 파일로 저장하고 다시 불러오는 것을 확인했습니다.
+이번 실습에서는 SQLite를 사용하여 학과 정보를 저장할 테이블을 생성하고 데이터를 삽입·조회해보았습니다.
+ 
+ `department` 테이블에 학과 정보를 삽입하면서 중복 키 오류를 확인하는 과정을 수행했습니다.
 
+ 이미 존재하는 `departid`인 `1`을 사용하여 `INSERT INTO department VALUES (1, '컴퓨터시스템공학과', 80);` 를 시도했을 때,
 
- 메모리 상의 데이터베이스를 `.save univ`로 파일로 저장하고, `.open univ`로 다시 불러와 `.tables와 SELECT * FROM department;`로 정상적으로 데이터를 확인하였습니다.
+ `Runtime error: UNIQUE constraint failed: department.departid (19)` 오류 메시지가 출력되는 것을 확인했습니다.
+
+ 이 과정을 통해 데이터베이스가 중복된 데이터를 허용하지 않고 최소화한다는 것을 배울 수 있게 되었습니다. 
+
+그리고 메모리 상의 데이터베이스를 파일로 저장하고 다시 불러오는 것을 확인했습니다.
+
+메모리 상의 데이터베이스를 `.save univ`로 파일로 저장하고, `.open univ`로 다시 불러와 `.tables와 SELECT * FROM department;`로 정상적으로 데이터를 확인하였습니다.
 
  이후 데이터가 제대로 저장되었는지 확인하고자 `.save univ`를 다시 시도했으나, `Error: database is locked`가 발생하여 이를 조사해보았더니 
 
