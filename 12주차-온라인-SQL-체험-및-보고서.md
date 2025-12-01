@@ -1,0 +1,22 @@
+
+단계 | SQL 명령어 | 실행 목적
+-- | -- | --
+A-1. 구조 확인 | DESCRIBE mysql_test_a; | mysql_test_a 테이블의 **관계 스키마(속성 이름 및 자료형)**를 확인하고 캡처합니다.
+
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/75ac7229-11ef-4c14-a6e8-e28350b57111" />
+
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/81c03d10-dabf-4f02-995a-fa775ce1a425" />
+
+
+단계 | SQL 명령어 | 실행 목적
+-- | -- | --
+A-2. 전체 조회 | SELECT * FROM mysql_test_a; | 테이블에 저장된 **모든 데이터(튜플/레코드)**를 조회하여 현재 데이터 상태를 파악합니다.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6fe67f48-fb73-44da-a2cc-a70506951059" />
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/33d73fd7-3745-409a-87dc-1696ddfa2b4b" />
+
+
+
