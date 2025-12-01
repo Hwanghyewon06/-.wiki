@@ -16,13 +16,11 @@
 
 
 
----
-
 ## 2. 실습 목표
 
 교수님 지시에 따라, 온라인 SQL 실습 사이트를 활용하여 관계형 데이터베이스의 구조(관계 스키마)와 기본 데이터 조작 명령어(DML: INSERT, SELECT, UPDATE, DELETE)를 직접 실행해 보고 SQL 명령어의 실제 동작을 이해하는 것을 목표로 하였습니다.
 
----
+
 
 ## 3. 실습 내용
 
@@ -39,7 +37,7 @@
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/81c03d10-dabf-4f02-995a-fa775ce1a425" />
 
----
+
 
 #### A-2. 전체 조회
 
@@ -50,7 +48,6 @@
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6fe67f48-fb73-44da-a2cc-a70506951059" />
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/33d73fd7-3745-409a-87dc-1696ddfa2b4b" />
----
 
 ### B. 데이터 조작 실습
 
@@ -65,7 +62,6 @@
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d091fe79-1504-4f30-9f90-691586fc4710" />
 
 
----
 
 #### B-2. 데이터 수정 (UPDATE)
 
@@ -77,7 +73,7 @@
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/1132ad63-22c1-4d4e-9ef2-d4984321f990" />
 
----
+
 
 #### B-3. 데이터 조회 (SELECT 조건)
 
@@ -90,7 +86,7 @@
 
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/d5ae96da-695d-45f5-a423-f655017cf44d" />
 
----
+
 
 #### B-4. 데이터 삭제 (DELETE)
 
@@ -103,7 +99,7 @@
 
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/d3ced579-844b-4e42-90d8-d9df501589af" />
 
----
+
 
 ## 4. 개념 정리
 
@@ -122,7 +118,7 @@
 
 → 즉, **스키마 = 구조 / 속성 = 구조의 구성요소**
 
----
+
 
 ### 🔹 DELETE vs DROP
 
@@ -130,7 +126,7 @@
 
   * 테이블의 데이터(레코드)를 삭제하는 DML 명령어
   * 테이블 구조는 그대로 유지됨
-  * 실습에서 id=6 레코드를 삭제한 것이 예시
+  * 실습에서 `id=6` 레코드를 삭제한 것이 예시
 
 * **DROP**
 
@@ -138,7 +134,7 @@
   * 구조, 데이터, 제약조건 모두 제거됨
   * 복구가 어려움
 
-→ **DELETE는 내용만 삭제 / DROP은 테이블 자체 삭제**
+ **즉 DELETE는 내용만 삭제 / DROP은 테이블 자체 삭제**
 
----
+
 
