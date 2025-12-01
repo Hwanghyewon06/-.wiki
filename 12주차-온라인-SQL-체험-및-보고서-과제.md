@@ -14,7 +14,7 @@
 
 교수님 지시에 따라, 사이트 우측 상단의 데이터베이스 선택 메뉴에서 **MySQL 5.6**을 선택하고 실습을 진행하였습니다.
 
-※ 아래 이미지는 **크기 수정 없이 그대로 캡처하여 삽입**하였습니다.
+
 
 ---
 
@@ -38,6 +38,7 @@
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/75ac7229-11ef-4c14-a6e8-e28350b57111" />
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/81c03d10-dabf-4f02-995a-fa775ce1a425" />
+
 ---
 
 #### A-2. 전체 조회
