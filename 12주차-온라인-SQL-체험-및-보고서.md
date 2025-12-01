@@ -30,4 +30,8 @@ B-1. 데이터 입력 (INSERT) | ``` INSERT INTO mysql_test_a (id, firstname, la
 
 
 
+단계 | SQL 명령어 | 실행 목적 및 보고서 내용
+-- | -- | --
+B-2. 데이터 수정 (UPDATE) | ``` UPDATE mysql_test_a SET email = 'new_email@test.com' WHERE id = 1; ``` | id가 1인 레코드의 이메일 주소를 수정하고, SELECT *로 수정된 결과를 캡처합니다.
+
 
