@@ -44,6 +44,6 @@ B-3. 데이터 조회 (SELECT 조건) | ``` SELECT firstname, email FROM mysql_t
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d92f7e00-97dd-443c-81ec-dedcf759e42a" />
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d5ae96da-695d-45f5-a423-f655017cf44d" />
+<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/d5ae96da-695d-45f5-a423-f655017cf44d" />
 
 
