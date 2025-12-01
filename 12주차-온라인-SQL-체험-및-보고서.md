@@ -50,7 +50,7 @@ B-3. 데이터 조회 (SELECT 조건) | ``` SELECT firstname, email FROM mysql_t
 
 단계 | SQL 명령어 | 실행 목적 및 보고서 내용
 -- | -- | --
-B-4. 데이터 삭제 (DELETE) | DELETE FROM mysql_test_a WHERE id = 6; | 자신이 삽입한 레코드를 삭제하고, SELECT *로 삭제된 최종 결과를 캡처합니다.
+B-4. 데이터 삭제 (DELETE) | ``` DELETE FROM mysql_test_a WHERE id = 6; ```| 자신이 삽입한 레코드를 삭제하고, SELECT *로 삭제된 최종 결과를 캡처합니다.
 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/e540cf93-d54f-4b5d-8a70-1300a57e4b53" />
